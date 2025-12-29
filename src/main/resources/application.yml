@@ -28,7 +28,7 @@ spring:
 #      path: /h2-console
 
 server:
-  port: 9029
+  port: ${PORT:8080}
   servlet:
     context-path: /hospital
 
