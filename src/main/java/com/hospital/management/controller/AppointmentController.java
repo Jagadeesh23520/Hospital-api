@@ -13,10 +13,11 @@ import com.hospital.management.service.AppointmentService;
 import java.util.List;
 import java.util.Map;
 
-@CrossOrigin(origins = "http://localhost:4200")
+
 @RestController
 @RequestMapping("/appointments")
 @RequiredArgsConstructor
+@CrossOrigin
 public class AppointmentController {
 
 	private final AppointmentService service;
